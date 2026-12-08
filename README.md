@@ -24,7 +24,7 @@ Portfolio: [azuanymila.me](https://azuanymila.me) · Blog: [readme.azuanymila.me
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| [**Cebada/AI**](https://cebada.app) | Parcel-level malting barley yield estimator (t/ha) across Hidalgo, Puebla, and Tlaxcala with distance- and municipality-weighted spatial modeling (FIRA 2026). | `TypeScript`, `Spatial ML`, `Geospatial` |
+| [**Cebada/AI**](https://cebada.app) | 1st Place at Reto AgroCebada FIRA 2026 — parcel-level malting barley yield estimator (t/ha) across Hidalgo, Puebla, and Tlaxcala with distance- and municipality-weighted spatial modeling. | `TypeScript`, `Spatial ML`, `Geospatial` |
 | **Speakable Tactile Abacus** | 3D-printed beads with neodymium magnets over Hall-effect sensor rods and real-time spoken feedback for blind students. | `ESP32`, `C`, `Hall Sensors`, `3D Printing` |
 | [**Stomadida**](https://apps.apple.com/us/app/stomadida-stoma-care-guide/id6746772397) | Interactive 3D ostomy care simulators and multilingual clinical guidance validated with healthcare specialists (FAIS). | `Swift`, `visionOS`, `iPadOS` |
 | [**ColorScore**](https://github.com/azu-any/AppAccesibilidad.git) | On-device Core ML soccer player tracking with distinct geometric team overlays for color-blind fans. | `Swift`, `Core ML`, `Computer Vision` |
