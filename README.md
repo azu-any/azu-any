@@ -31,6 +31,7 @@ Portfolio: [azuanymila.me](https://azuanymila.me) · Blog: [readme.azuanymila.me
 | [**MAIA: Mobility AI**](https://github.com/JorgeVenegas/zepedapp.git) | 1st Place at Mobility & AI Hackathon 2025 — AI triage pipeline turning commuter reports into actionable route diagnostics. | `React`, `AI Analytics`, `Civic Tech` |
 | **Accessible PDF Remediator** | Offline, zero-cloud iOS & macOS app that reconstructs semantic heading, figure, and reading-order tags in flat PDFs. | `Swift`, `Core ML`, `Offline OCR` |
 | [**AI Image Coherence**](https://link.springer.com/chapter/10.1007/978-3-031-75540-8_15) | First-author Springer LNCS paper (*"Easy for Us, Complex for AI"*) surveying coherence metrics across VAEs, GANs, and diffusion models. | `Python`, `Generative AI`, `Springer LNCS` |
+| [**readme.azuanymila.me**](https://readme.azuanymila.me) | Personal bilingual engineering blog and project notebook sharing build logs, architectural trade-offs, and accessibility write-ups in MDX. | `Next.js 15`, `MDX`, `Shiki`, `Cloudflare Workers` |
 
 More projects (including quantum computing notebooks and open physics simulations) at [azuanymila.me/projects](https://azuanymila.me/projects).
 
