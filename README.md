@@ -1,55 +1,52 @@
-[![MasterHead: Building the puzzle, one piece at a time. CS @UDLAP • 2x Apple Intern](header.png)](https://github.com/azu-any)
+[![Building the puzzle, one piece at a time. CS @ UDLAP · 2x Apple Intern](header.png)](https://azuanymila.me)
 
 # Azuany Mila
 
-> "Building software for people, not the other way around."
+Hi, I'm Azu — a Computer Systems Engineering student from Puebla, Mexico (UDLAP '27) focused on building human-centered, accessible systems.
 
-I am a Computer Systems Engineering student in the UDLAP and an alumna of the Apple Developer Academy. My engineering focus lives at the exact intersection of native iOS development, human-computer interaction, and machine learning. 
+Along the way I've built VoiceOver and SwiftUI developer experiences across two internships at Apple, studied iOS and visionOS development in Naples, and taught coding to 200+ kids back home.
 
-Whether I am integrating Core ML models for live sports analytics or engineering hardware for visually impaired students, I care deeply about the practical, accessible impact of technology.
-
----
-
-### Current Trajectory
-- **Engineering at Apple:** Returning as a Software Engineering Intern on the **Accessibility** team in Cupertino (Summer 2026), following my previous internship on the **Xcode Previews** team (Summer 2025).
-- **Academic Research:** Developing an on-device iOS and macOS application utilizing computer vision to automatically detect document layouts and convert presentations into accessible PDFs. 
-- **STEM Advocacy:** Teaching computational thinking and interface modification to primary school students using Swift Playgrounds.
+Portfolio: [azuanymila.me](https://azuanymila.me) · Blog: [readme.azuanymila.me](https://readme.azuanymila.me) · LinkedIn: [linkedin.com/in/azuany-mila](https://www.linkedin.com/in/azuany-mila/)
 
 ---
 
-### Featured Architecture & Projects
+### Experience
 
-Find my complete portfolio at [azuanymila.me](https://azuanymila.me/).
+- **Apple** — Software Engineer Intern, Media Platforms Accessibility (2026) & Xcode Previews (2025)
+- **Jr. Developers Academy** — Instructor & Community Outreach Program Manager, teaching Swift and computational thinking to 200+ elementary students in Puebla
+- **Apple Developer Academy (UNINA)** — iOS & visionOS Developer in Naples, Italy (2024–25)
+- **abat Northamerica** — Artificial Intelligence Intern, deploying computer-vision pipelines on Jetson Nano and Raspberry Pi (2024)
+- **UDLAP** — B.S. Computer Systems Engineering, Honors Program (10.0 / 10.0 GPA)
 
-| Project | Description | Core Technology |
+---
+
+### Featured Work
+
+| Project | What it does | Stack |
 | :--- | :--- | :--- |
-| **ColorScore** | Real-time native iOS application that uses on-device machine learning to detect and overlay customizable geometric shapes on soccer players during live matches. | `SwiftUI`, `Core ML`, `K-Means` |
-| **FemCoding Challenge 2026** | My very first hackathon experience! I designed a native platform connecting STEM students with mentors using a custom matching algorithm. | `Swift`, `UIKit`, `XCTest` |
-| **Stomadida** | A multi-platform application providing interactive 3D healthcare tutorials for ostomy care, developed in collaboration with international healthcare professionals. | `visionOS`, `iPadOS`, `ARKit` |
-| **Accessible Tactile Abacus** | Hardware-software system designed for visually impaired students, translating physical movements into speakable audio feedback. | `Verilog`, `C`, `ESP32` |
+| **Speakable Tactile Abacus** | 3D-printed beads with neodymium magnets over Hall-effect sensor rods and real-time spoken feedback for blind students. | `ESP32`, `C`, `Hall Sensors`, `3D Printing` |
+| [**Stomadida**](https://apps.apple.com/us/app/stomadida-stoma-care-guide/id6746772397) | Interactive 3D ostomy care simulators and multilingual clinical guidance validated with healthcare specialists (FAIS). | `Swift`, `visionOS`, `iPadOS` |
+| [**ColorScore**](https://github.com/azu-any/AppAccesibilidad.git) | On-device Core ML soccer player tracking with distinct geometric team overlays for color-blind fans. | `Swift`, `Core ML`, `Computer Vision` |
+| [**MAIA: Mobility AI**](https://github.com/JorgeVenegas/zepedapp.git) | 1st Place at Mobility & AI Hackathon 2025 — AI triage pipeline turning commuter reports into actionable route diagnostics. | `React`, `AI Analytics`, `Civic Tech` |
+| **Accessible PDF Remediator** | Offline, zero-cloud iOS & macOS app that reconstructs semantic heading, figure, and reading-order tags in flat PDFs. | `Swift`, `Core ML`, `Offline OCR` |
+| [**AI Image Coherence**](https://link.springer.com/chapter/10.1007/978-3-031-75540-8_15) | First-author Springer LNCS paper (*"Easy for Us, Complex for AI"*) surveying coherence metrics across VAEs, GANs, and diffusion models. | `Python`, `Generative AI`, `Springer LNCS` |
+
+More projects (including quantum computing notebooks and open physics simulations) at [azuanymila.me/projects](https://azuanymila.me/projects).
 
 ---
 
-### Publications
+### Technologies
 
-- **MICAI 2024:** Co-author of *"Easy for Us, Complex for AI: Assessing the Coherence of Generated Realistic Images,"* exploring the tangible evaluation of generative models.
-
----
-
-### Technical Arsenal
-
-**Core Competencies:** Native Apple Ecosystem, Human-Computer Interaction, Machine Learning Pipelines, Automated Testing.
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | `Swift` `Python` `C` `Java` |
-| **Apple Development** | `SwiftUI` `UIKit` `visionOS` `ARKit` `AVFoundation` |
-| **AI & Data Science** | `Core ML` `PyTorch` `TensorFlow` `OpenCV` `YOLO` `LLMs` |
-| **Engineering Tools** | `XCTest` `Git` `Neovim` `LaTeX` `Docker` `Supabase` |
-
+- **Languages:** `Swift` · `Python` · `C` · `Java` · `TypeScript` · `JavaScript` · `SQL`
+- **Apple & Mobile:** `SwiftUI` · `UIKit` · `visionOS` · `Core ML` · `VoiceOver`
+- **Web & Systems:** `React` · `Next.js` · `Tailwind CSS` · `Node.js` · `PostgreSQL` · `Docker` · `Git` · `LaTeX`
 
 ---
 
-### Beyond the Terminal
+### Outside of code
 
-When I am not writing code or evaluating models, you can find me assembling complex jigsaw puzzles, playing video games, or reading some drama. 
+To me, joy comes when you figure out where a piece belongs — it's never just about the final picture, it's about the journey. Outside of code, you'll usually find me working through a thousand-piece puzzle, building LEGO sets, or exploring somewhere new.
+
+---
+
+Reach out anytime at [azuany.mila@gmail.com](mailto:azuany.mila@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/azuany-mila/).
