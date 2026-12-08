@@ -1,4 +1,4 @@
-[![MasterHead: Azuany Mila center in the title follow by Computer Systems Engineering student](header.png)](https://github.com/azu-any)
+[![MasterHead: Building the puzzle, one piece at a time. CS @UDLAP • 2x Apple Intern](header.png)](https://github.com/azu-any)
 
 # Azuany Mila
 
